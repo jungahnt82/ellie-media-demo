@@ -131,3 +131,14 @@ textarea::placeholder{color:#b5b6ae}
 .inside .cta:hover{background:#fff}
 .inside #filters [aria-pressed=true]{border-color:#ff6337}
 @media(max-width:360px){.inside .brand{font-size:21px}}
+
+#dots button, .edit-sample { position:relative }
+.edit-sample { width:38% }
+.edit-sample:has(.portrait) { width:20% }
+#choice .edit-sample img { display:block; width:100% }
+.hover-film {
+  position:absolute; inset:0; width:100%; height:100%; object-fit:cover;
+  pointer-events:none; opacity:0; transition:opacity .18s;
+}
+.hover-film.playing { opacity:1 }
+#dots .hover-film { top:5px; height:calc(100% - 10px) }

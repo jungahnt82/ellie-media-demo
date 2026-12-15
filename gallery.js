@@ -19,6 +19,7 @@ const slides = films.map(([id,name],i)=>{
   track.append(slide);
   const dot = document.createElement('button');
   const thumb = slide.querySelector('img').cloneNode();
+  slide.dataset.preview = dot.dataset.preview = id;
   dot.append(thumb);
   dot.ariaLabel = 'Select '+name;
   dot.onclick = ()=>select(i);
@@ -133,7 +134,7 @@ function follow(event){
   if(event.pointerType!=='mouse' || event.buttons || modal.open || start!==null || reduced.matches) return;
   const rect = track.getBoundingClientRect();
   const x = (event.clientX-rect.left)/rect.width - .5;
-  const edge = Math.min(.32,slides[current].offsetWidth/rect.width/2+.009);
+  const edge = Math.min(.5,slides[current].offsetWidth/rect.width/2+.009);
   if(Math.abs(x)<edge) return stopHover();
   delay = Math.round(1420-670*(Math.abs(x)-edge)/(.5-edge));
   if(direction===Math.sign(x)) return;

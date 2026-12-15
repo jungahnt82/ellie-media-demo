@@ -41,6 +41,7 @@ if (form) {
     const image = choice.querySelector('img');
     form.querySelector('output').textContent = '';
     choice.hidden = !select.value;
+    image.parentElement.dataset.preview = select.value;
     if (!select.value) {
       image.removeAttribute('src');
       return;
