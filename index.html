@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Browse six real estate tour and reel edits by Ellie Media. Choose a style and request a quote.">
+<title>Ellie Media — Real Estate Film Editing</title>
+<link rel="stylesheet" href="style.css?v=3">
+<link rel="stylesheet" href="gallery.css">
+<link rel="stylesheet" href="lens.css?v=5">
+<script defer src="slate.js?v=9"></script>
+<script defer src="gallery.js?v=6">
+</script>
+<script>
+function routeWork(){if(location.hash==='#work') location.replace('work.html')}
+routeWork();
+addEventListener('hashchange',routeWork);
+</script>
+<link rel="stylesheet" href="studio.css?v=4">
+<link rel="stylesheet" href="color.css">
+<link rel="stylesheet" href="slate.css?v=10">
+</head>
+<body class="studio">
+<section role="main" id="opening" aria-label="Ellie Media studio">
+  <div id="backdrop" aria-hidden="true"></div>
+  <div class="door left" aria-hidden="true"></div><div class="door right" aria-hidden="true"></div>
+  <div class="mast"><a class="word" href="#intro">Ellie<span>.</span>Media</a></div>
+  <nav id="targets" aria-label="Studio">
+    <a href="#films" data-film="jEX2y0xW57w"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3L20 12 5 21Z"/></svg>Gallery</a>
+    <a href="work.html" data-film="wIZSION4_bs" data-vertical><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z"/></svg>All work</a>
+    <a href="about.html" data-film="oJ46C5eqNpo"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="7" r="4"/><path d="M3 22a9 9 0 0 1 18 0"/></svg>About</a>
+    <a href="contact.html" data-film="KWgmaDdZSxc" data-vertical><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 5h20v14H2zM2 5l10 8L22 5"/></svg>Get a quote</a>
+  </nav>
+  <button id="skip">Skip intro →</button>
+  <div id="stage">
+    <button id="slate" data-film="jEX2y0xW57w" aria-label="Preview luxury film and open gallery">
+      <svg id="board" aria-hidden="true" viewBox="0 0 520 480">
+        <defs>
+          <linearGradient id="paint" x2=".6" y2="1"><stop stop-color="#30353c"/><stop offset="1" stop-color="#101217"/></linearGradient>
+          <linearGradient id="bolt" x2=".8" y2="1"><stop stop-color="white"/><stop offset=".4" stop-color="#85888c"/><stop offset=".7" stop-color="#393c43"/><stop offset="1" stop-color="#ddd"/></linearGradient>
+          <pattern id="stripes" width="90" height="500" patternUnits="userSpaceOnUse" patternTransform="skewX(-30)"><path fill="#faf3e5" d="M0 0H45V500H0Z"/></pattern>
+        </defs>
+        <rect x="13" y="163" width="494" height="308" rx="9" fill="url(#paint)" stroke="#08090a" stroke-width="4"/>
+        <rect x="13" y="164" width="494" height="46" fill="#101115"/>
+        <path d="M65 164H506V208H65Z" fill="url(#stripes)"/>
+        <g id="stick"><rect x="13" y="116" width="494" height="45" rx="3" fill="#101115"/>
+          <path transform="translate(520 0) scale(-1 1)" d="M14 117H466V159H14Z" fill="url(#stripes)"/>
+        </g>
+        <path fill="#17191e" stroke="#46474a" stroke-width="2" d="M13 206V138Q13 105 47 123L92 167V206Z"/>
+        <g fill="url(#bolt)" stroke="#050607"><circle cx="34" cy="139" r="9"/><circle cx="34" cy="185" r="8"/><circle cx="70" cy="185" r="8"/></g>
+        <g text-anchor="middle" fill="#fff5df">
+          <text x="260" y="278" font-family="Georgia" font-weight="bold" font-style="italic" font-size="67" letter-spacing="-4">Ellie<tspan fill="#ff693b">.</tspan>Media</text>
+          <path d="M33 295H487M33 401H487M185 295V401M335 295V401" stroke="#fff5df" stroke-width="3"/>
+          <g font-family="DM Sans,Arial" font-size="16" letter-spacing="3"><text x="109" y="321">SCENE</text><text x="260" y="321">TAKE</text><text x="410" y="321">ROLL</text></g>
+          <g font-family="Barlow Condensed,Arial" font-size="64"><text id="scene" x="109" y="384">10</text><text x="260" y="384">12</text><text x="410" y="384">D</text></g>
+          <text id="legend" x="260" y="444" font-family="DM Sans,Arial" font-size="20" letter-spacing="4">REAL ESTATE FILMS</text>
+        </g>
+      </svg>
+    </button>
+  </div>
+  <div class="headline"><h1>Real estate<br>in motion.</h1><p>Video editing for photographers<br>and real estate media teams.</p></div>
+  <button id="enter"><span>↗</span>Explore films</button>
+</section>
+<div id="collection" hidden>
+<a class="skip" href="#gallery">Skip to films</a>
+<header>
+<a class="brand" href="#intro">Ellie<span>.</span>Media</a>
+<nav aria-label="Main">
+<a href="#intro">Studio</a>
+<a href="work.html">All work</a>
+<a href="about.html">About</a>
+<a href="contact.html">Get a quote ↗</a>
+</nav>
+</header>
+<main id="gallery">
+<div class="introline">
+<h1>Real estate video editing</h1>
+<p>Property tours and vertical reels for photographers and media teams.</p>
+</div>
+<section aria-label="Selected films" aria-roledescription="carousel">
+<div id="track">
+</div>
+<div class="desk">
+<div class="controls">
+<button id="prev" aria-label="Previous film">←</button>
+<div aria-live="polite">
+<small id="count">
+</small>
+<h2 id="title">
+</h2>
+</div>
+<button id="next" aria-label="Next film">→</button>
+</div>
+<div id="dots">
+</div>
+<a id="quote">Ask about this edit ↗</a>
+</div>
+<p class="guide">Move left or right over the gallery to browse. Center to pause.</p>
+</section>
+</main>
+<dialog aria-label="Video player">
+<div class="bar">
+<strong>
+</strong>
+<button autofocus>Close ×</button>
+</div>
+<div id="screen">
+</div>
+<div class="bar">
+<a target="_blank" rel="noopener">Watch on YouTube ↗</a>
+<a>Get a quote ↗</a>
+</div>
+</dialog>
+<footer>© Ellie Media Co., Ltd.<nav>
+<a href="https://www.instagram.com/ellie.media268/">Instagram</a>
+<a href="https://www.youtube.com/@ellie.media268">YouTube</a>
+<a href="contact.html">Contact</a>
+</nav>
+</footer>
+</div></body>
+</html>
